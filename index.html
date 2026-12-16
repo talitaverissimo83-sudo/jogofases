@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Missão Dev - Pixel Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-container">
+
+        <header class="topbar">
+            <div class="logo">
+                <div class="logo-icon">✦</div>
+                <div>
+                    <h1>MISSÃO DEV</h1>
+                    <span>PIXEL ADVENTURE</span>
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="stat">
+                    <span>FASE</span>
+                    <strong id="fase">01 / 20</strong>
+                </div>
+
+                <div class="stat">
+                    <span>CRISTAIS</span>
+                    <strong id="cristais">0 / 3</strong>
+                </div>
+
+                <div class="stat">
+                    <span>VIDAS</span>
+                    <strong id="vidas">♥ ♥ ♥</strong>
+                </div>
+            </div>
+        </header>
+
+        <section class="game-area">
+
+            <div class="world-name" id="mundo">
+                ILHAS CELESTIAIS
+            </div>
+
+            <canvas id="game" width="960" height="540"></canvas>
+
+            <div class="interaction-tip" id="dica">
+                A / D ou ← / → para andar · Espaço para pular
+            </div>
+
+            <div class="overlay" id="overlay">
+                <div class="modal">
+                    <span class="modal-label" id="subtitulo">
+                        UMA NOVA AVENTURA
+                    </span>
+
+                    <h2 id="titulo">MISSÃO DEV</h2>
+
+                    <p id="mensagem">
+                        Explore os mundos, aprenda sobre Projetos de Software
+                        e descubra os segredos dos cristais.
+                    </p>
+
+                    <button id="acao">
+                        COMEÇAR A AVENTURA
+                    </button>
+
+                    <small>
+                        Use as setas ou A e D para andar.
+                        Espaço para pular.
+                    </small>
+                </div>
+            </div>
+
+        </section>
+
+        <footer class="bottom-bar">
+
+            <div class="mission">
+                <div class="mission-icon">✧</div>
+
+                <div>
+                    <span>MISSÃO ATUAL</span>
+                    <strong id="objetivo">
+                        Colete os cristais e encontre o portal.
+                    </strong>
+                </div>
+            </div>
+
+            <div class="mobile-controls">
+                <button id="left">◀</button>
+                <button id="jump" class="jump-button">↑</button>
+                <button id="right">▶</button>
+                <button id="interact" class="interact-button">E</button>
+            </div>
+
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
